@@ -1,31 +1,31 @@
 {
   "format": 1,
   "ecran": {
-    "version": "3.2.10",
-    "fichier": "ecran/grt_ecran_3.2.10.bin",
-    "taille": 2157600,
-    "sha256": "bcb7cfb04ca53fc8b925370049a605ea893b54becab57f353edc199df6fd2845",
-    "date": "2026-11-20",
-    "notes": "Boite en mode AUTO : recalage en roulant apres un changement de pignon ou de couronne"
+    "version": "3.2.11",
+    "fichier": "ecran/grt_ecran_3.2.11.bin",
+    "taille": 2154000,
+    "sha256": "5ef37422658389f00b8941246ddb621e59965ad08b19b1498e24146ade80a2c9",
+    "date": "2026-11-22",
+    "notes": "Page COURSE gardee a la rentree au stand ; boite en apprentissage manuel"
   },
   "acquisition": {
     "acq": {
-      "version": "3.2.10",
-      "fichier": "acquisition/grt_acq_3.2.10.bin",
+      "version": "3.2.11",
+      "fichier": "acquisition/grt_acq_3.2.11.bin",
       "taille": 378432,
-      "sha256": "edd520a4a33e311ff42ed41f3b6e3bd339ba65b66167037af872d68f3e24f121"
+      "sha256": "3dfe7b56adb20b125636d1d1670f08398c5466b64187d47a96b0a28fd20a52c5"
     },
     "acq_pcb": {
-      "version": "3.2.10",
-      "fichier": "acquisition/grt_acq_pcb_3.2.10.bin",
+      "version": "3.2.11",
+      "fichier": "acquisition/grt_acq_pcb_3.2.11.bin",
       "taille": 378416,
-      "sha256": "4bec61ceb2833b96bc75cb0566f6a405c37045e7270a2095a79ad4b970c5f7ea"
+      "sha256": "3a83a8f9fe071e1832222bb59b2a45c039f8caa0ee3a37ef90d3eca6ebbb9e6c"
     },
     "acq_aio": {
-      "version": "3.2.10",
-      "fichier": "acquisition/grt_acq_aio_3.2.10.bin",
+      "version": "3.2.11",
+      "fichier": "acquisition/grt_acq_aio_3.2.11.bin",
       "taille": 378432,
-      "sha256": "031a185f3d9f382278bbebcc1a67aa36d404a8d0722ca0abf5c99c449a6c1e02"
+      "sha256": "20c9ecfd928db6c5af164b5a3cad89381606bca2a0c1344e2dd95ef5968910c1"
     }
   }
 }
