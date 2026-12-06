@@ -1,31 +1,31 @@
 {
   "format": 1,
   "ecran": {
-    "version": "3.2.13",
-    "fichier": "ecran/grt_ecran_3.2.13.bin",
-    "taille": 2155344,
-    "sha256": "4b43f2e99a953bdbd3218052fd6c7bf84b9c6b631cfdc959eb36ac3276e3ed15",
-    "date": "2026-11-23",
-    "notes": "Copie des sessions vers un PC Windows plus rapide"
+    "version": "3.2.14",
+    "fichier": "ecran/grt_ecran_3.2.14.bin",
+    "taille": 2155552,
+    "sha256": "a4589927a8b9111ee6e574dbdb2ca98d911631b1dd7ce65b883ac1fabb815b78",
+    "date": "2026-12-06",
+    "notes": "Apprentissage de la boite termine en roulant : le rapport engage s'affiche des que tous les rapports sont appris"
   },
   "acquisition": {
     "acq": {
-      "version": "3.2.13",
-      "fichier": "acquisition/grt_acq_3.2.13.bin",
+      "version": "3.2.14",
+      "fichier": "acquisition/grt_acq_3.2.14.bin",
       "taille": 378432,
-      "sha256": "4bdde7cac2133d05b5575eaacabc3f66f574473fd41ad31eef9696ddf176b989"
+      "sha256": "6eb5bc4d147a709bea47661662a32d0932ceb9cb1334f57d699378479940c035"
     },
     "acq_pcb": {
-      "version": "3.2.13",
-      "fichier": "acquisition/grt_acq_pcb_3.2.13.bin",
+      "version": "3.2.14",
+      "fichier": "acquisition/grt_acq_pcb_3.2.14.bin",
       "taille": 378416,
-      "sha256": "66374b52ae982c8053713a5686488643f8586b76d9bd4ebc91b9ae13763212b8"
+      "sha256": "75a957dade60c3e08df21d42e7fdd488626724ce011fe80a55a7a2b48502cf6a"
     },
     "acq_aio": {
-      "version": "3.2.13",
-      "fichier": "acquisition/grt_acq_aio_3.2.13.bin",
+      "version": "3.2.14",
+      "fichier": "acquisition/grt_acq_aio_3.2.14.bin",
       "taille": 378432,
-      "sha256": "7984d35e79e3e5dad1c937d49644749c61e529f20cd0f23cb7ecd6fedff09d23"
+      "sha256": "765e15e68dbf5437ffe1890a88ee52d46fdf11c5e65f0c8aade1234166a97dad"
     }
   }
 }
