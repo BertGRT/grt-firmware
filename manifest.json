@@ -27,5 +27,14 @@
       "taille": 378432,
       "sha256": "765e15e68dbf5437ffe1890a88ee52d46fdf11c5e65f0c8aade1234166a97dad"
     }
+  },
+  "app": {
+    "version": "3.3.21",
+    "fichier": "app/grt_app_3.3.21.bin",
+    "taille": 7076671,
+    "sha256": "c33b3c14303e4d879904d440f284c305bb11a757536a215c38b100ddf8390c00",
+    "apk_sha256": "b67ab3f27a338bcab2315e5b83120d20500e9ee555c77497c326d402df1f5336",
+    "date": "2026-12-27",
+    "notes": "L'app cherche maintenant ses propres mises a jour"
   }
 }
