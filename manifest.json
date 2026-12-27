@@ -1,31 +1,37 @@
 {
   "format": 1,
   "ecran": {
-    "version": "3.2.14",
-    "fichier": "ecran/grt_ecran_3.2.14.bin",
-    "taille": 2155552,
-    "sha256": "a4589927a8b9111ee6e574dbdb2ca98d911631b1dd7ce65b883ac1fabb815b78",
-    "date": "2026-12-06",
-    "notes": "Apprentissage de la boite termine en roulant : le rapport engage s'affiche des que tous les rapports sont appris"
+    "version": "3.2.17-dev",
+    "fichier": "ecran/grt_ecran_3.2.17-dev.bin",
+    "taille": 2156368,
+    "sha256": "c8d122d437bbc8fabee38492ef2fa4a36f0d6ca8faaa740924386c1fee3bb765",
+    "date": "2026-12-27",
+    "notes": "Page GAZ / FREIN : barre de frein etalonnee a la main (FREIN LACHE, FREIN SERRE)"
   },
   "acquisition": {
     "acq": {
-      "version": "3.2.14",
-      "fichier": "acquisition/grt_acq_3.2.14.bin",
+      "version": "3.2.17-dev",
+      "fichier": "acquisition/grt_acq_3.2.17-dev.bin",
       "taille": 378432,
-      "sha256": "6eb5bc4d147a709bea47661662a32d0932ceb9cb1334f57d699378479940c035"
+      "sha256": "098e1247041d671f1dac5597072186518f53ec0d7eb5ef3ffaa8626ee600d658"
     },
     "acq_pcb": {
-      "version": "3.2.14",
-      "fichier": "acquisition/grt_acq_pcb_3.2.14.bin",
-      "taille": 378416,
-      "sha256": "75a957dade60c3e08df21d42e7fdd488626724ce011fe80a55a7a2b48502cf6a"
+      "version": "3.2.17-dev",
+      "fichier": "acquisition/grt_acq_pcb_3.2.17-dev.bin",
+      "taille": 378432,
+      "sha256": "fa2d0947f0d3c2ad4a282e199449779a11e7cf195608b7d44f42e7dfea5b6e05"
     },
     "acq_aio": {
-      "version": "3.2.14",
-      "fichier": "acquisition/grt_acq_aio_3.2.14.bin",
+      "version": "3.2.17-dev",
+      "fichier": "acquisition/grt_acq_aio_3.2.17-dev.bin",
+      "taille": 378416,
+      "sha256": "d13b8da2fbd2f2c71d293c5d5cc3a48fa3c018e36d4d6588e1dea73288242b74"
+    },
+    "acq_eco": {
+      "version": "3.2.17-dev",
+      "fichier": "acquisition/grt_acq_eco_3.2.17-dev.bin",
       "taille": 378432,
-      "sha256": "765e15e68dbf5437ffe1890a88ee52d46fdf11c5e65f0c8aade1234166a97dad"
+      "sha256": "85bbca2a3844d3d446b2eb08445ec6ec967733993bbc286e098d292e171af75a"
     }
   },
   "app": {
